@@ -1,0 +1,29 @@
+Source: php-tbachert-spi
+Section: php
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ pkg-php-tools,
+ php-cli,
+ jq,
+ phpab,
+ appstream,
+Standards-Version: 4.7.0
+Homepage: https://github.com/Nevay/spi
+Rules-Requires-Root: no
+Vcs-Git: https://github.com/Vitexus/spi.git
+Vcs-Browser: https://github.com/Vitexus/spi
+
+Package: php-tbachert-spi
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ php-common,
+ php-composer-semver,
+ composer,
+Description: Service provider loading facility for PHP
+ A ServiceLoader-style service provider discovery/loading facility for
+ PHP, modeled after Java's java.util.ServiceLoader. Used by the
+ OpenTelemetry PHP SDK to discover pluggable exporters/propagators.

@@ -1,0 +1,8 @@
+php-tbachert-spi (1.0.6~git20260122.7456512-1) UNRELEASED; urgency=medium
+
+  * Initial packaging of tbachert/spi (git snapshot 7456512, one commit
+    past tag v1.0.5, matching the exact version resolved by the
+    OpenTelemetry PHP SDK's composer.lock), a dependency of the
+    OpenTelemetry PHP SDK used by MultiFlexi's OTLP metrics exporter.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Thu, 09 Jul 2026 12:57:36 +0200

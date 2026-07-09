@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>cz.vitexsoftware.php-tbachert-spi</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>SPI for PHP</name>
+  <summary>Service provider loading facility for PHP</summary>
+  <description>
+    <p>
+      A ServiceLoader-style service provider discovery/loading facility
+      for PHP, modeled after Java's java.util.ServiceLoader. Used by the
+      OpenTelemetry PHP SDK to discover pluggable exporters and
+      propagators.
+    </p>
+  </description>
+  <icon type="stock">package-x-generic</icon>
+  <url type="homepage">https://github.com/Nevay/spi</url>
+</component>
